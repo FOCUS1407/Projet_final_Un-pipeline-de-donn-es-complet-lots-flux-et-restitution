@@ -1,0 +1,33 @@
+# Configuration confidentielle
+.env
+.env.*
+!.env.example
+
+# Environnements virtuels Python
+.venv/
+.venv-*/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Couverture des tests
+.coverage
+htmlcov/
+
+# Donnees brutes
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/weather_history.jsonl
+
+# Configuration locale
+.streamlit/secrets.toml
+.DS_Store
+
+# Fichiers temporaires et sauvegardes
+*.bak
+*.tmp
+*.log

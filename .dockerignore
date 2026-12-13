@@ -1,0 +1,38 @@
+# Environnements virtuels Python
+.venv/
+.venv-*/
+venv/
+env/
+
+# Cache Python
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+.pytest_cache/
+
+# Git
+.git/
+.gitignore
+
+# Variables d'environnement confidentielles
+.env
+.env.*
+!.env.example
+
+# Configuration des editeurs
+.vscode/
+.idea/
+.streamlit/secrets.toml
+
+# Fichiers temporaires
+*.tmp
+*.log
+*.bak
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+
+# Rapports de couverture
+.coverage
+htmlcov/
