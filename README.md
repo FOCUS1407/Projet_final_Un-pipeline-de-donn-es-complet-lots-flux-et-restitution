@@ -852,8 +852,6 @@ Le projet répond à un périmètre pédagogique et présente plusieurs limites 
 
 Les améliorations envisageables comprennent la collecte de plusieurs villes, l'automatisation périodique du batch, la surveillance des services, la gestion explicite des intervalles de mesure et le déploiement d'une architecture Kafka répliquée.
 
-##
-
 ## &#x20;Utilisation de l'intelligence artificielle
 
 ChatGPT a été utilisé comme outil d'assistance au développement et à l'apprentissage pour :
@@ -870,7 +868,7 @@ Les commandes, les tests et les vérifications du pipeline ont été exécutés 
 
 L'auteur reste responsable du code rendu, de sa validation et de sa compréhension.
 
-## 15. Références
+## 14. Références
 
 - Open-Meteo : [https://open-meteo.com/](https://open-meteo.com/)
 - Documentation Open-Meteo : [https://open-meteo.com/en/docs](https://open-meteo.com/en/docs)
