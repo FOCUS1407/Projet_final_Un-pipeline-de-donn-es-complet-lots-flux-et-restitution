@@ -852,7 +852,7 @@ Le projet répond à un périmètre pédagogique et présente plusieurs limites 
 
 Les améliorations envisageables comprennent la collecte de plusieurs villes, l'automatisation périodique du batch, la surveillance des services, la gestion explicite des intervalles de mesure et le déploiement d'une architecture Kafka répliquée.
 
-## &#x20;Utilisation de l'intelligence artificielle
+## 14. &#x20;Utilisation de l'intelligence artificielle
 
 ChatGPT a été utilisé comme outil d'assistance au développement et à l'apprentissage pour :
 
